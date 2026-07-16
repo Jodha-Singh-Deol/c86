@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="aboutGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2129"/>
+      <stop offset="100%" stop-color="#0e1114"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#aboutGrad)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04"><path d="M0 100H800 M0 200H800 M0 300H800 M0 400H800 M0 500H800 M100 0V600 M200 0V600 M300 0V600 M400 0V600 M500 0V600 M600 0V600 M700 0V600"/></g>
+  <rect x="0" y="470" width="800" height="130" fill="#0a0c0e"/>
+  <g fill="none" stroke="#c9a227" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 470 V260 L400 130 L650 260 V470"/>
+    <path d="M100 280 L400 120 L700 280"/>
+    <path d="M150 260 H650" opacity="0.55"/>
+    <rect x="200" y="320" width="90" height="100" opacity="0.85"/>
+    <path d="M245 320 V420" opacity="0.5"/>
+    <rect x="510" y="320" width="90" height="100" opacity="0.85"/>
+    <path d="M555 320 V420" opacity="0.5"/>
+    <rect x="360" y="360" width="80" height="110" opacity="0.85"/>
+    <path d="M400 220 V150" opacity="0.7"/>
+  </g>
+  <!-- surveyor / measuring accents -->
+  <g stroke="#c9a227" stroke-opacity="0.6" stroke-width="2" fill="none">
+    <path d="M150 500 H650"/>
+    <path d="M150 492 V508 M650 492 V508"/>
+    <circle cx="400" cy="500" r="4" fill="#c9a227"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="markTitle">
+  <title id="markTitle">Golden Construction</title>
+  <defs>
+    <linearGradient id="goldGradMark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0c869"/>
+      <stop offset="50%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#9c7a17"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#14181c"/>
+  <g transform="translate(13,15)">
+    <path d="M60 6 L114 42 L96 42 L96 88 C96 101 86 111 71 111 L47 111 C29 111 14 96 14 78 L14 60 L32 60 L32 78 C32 87 39 94 47 94 L71 94 C77 94 79 90 79 87 L79 42 L60 42 L6 6 L26 6 L60 26 L60 6 Z" fill="url(#goldGradMark)"/>
+    <rect x="14" y="60" width="18" height="12" fill="#14181c"/>
+  </g>
+</svg>

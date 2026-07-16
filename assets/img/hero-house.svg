@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2129"/>
+      <stop offset="100%" stop-color="#0e1114"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0c869"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#skyGrad)"/>
+
+  <!-- blueprint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <g id="vlines"></g>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80H1600 M0 180H1600 M0 280H1600 M0 380H1600 M0 480H1600 M0 580H1600 M0 680H1600 M0 780H1600 M0 880H1600"/>
+    <path d="M80 0V1000 M280 0V1000 M480 0V1000 M680 0V1000 M880 0V1000 M1080 0V1000 M1280 0V1000 M1480 0V1000"/>
+  </g>
+
+  <!-- ground -->
+  <rect x="0" y="760" width="1600" height="240" fill="#0a0c0e"/>
+
+  <!-- modern extension house, line art -->
+  <g fill="none" stroke="url(#goldLine)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- main house block -->
+    <path d="M300 760 V520 L560 380 L820 520 V760" />
+    <path d="M300 520 H820" opacity="0.6"/>
+    <!-- roof line -->
+    <path d="M260 540 L560 370 L860 540" />
+    <!-- flat-roof extension -->
+    <path d="M820 760 V620 H1150 V760" />
+    <path d="M820 620 H1150" opacity="0.6"/>
+    <!-- large glazing on extension -->
+    <path d="M860 760 V660 H1110 V760" opacity="0.85"/>
+    <path d="M930 660 V760 M1000 660 V760 M1070 660 V760" opacity="0.5"/>
+    <!-- windows on main house -->
+    <rect x="360" y="580" width="90" height="110" opacity="0.85"/>
+    <path d="M405 580 V690" opacity="0.5"/>
+    <rect x="670" y="580" width="90" height="110" opacity="0.85"/>
+    <path d="M715 580 V690" opacity="0.5"/>
+    <!-- door -->
+    <rect x="510" y="640" width="70" height="120" opacity="0.85"/>
+    <!-- chimney -->
+    <path d="M700 430 V330 H740 V455"/>
+  </g>
+
+  <!-- crane silhouette, right side -->
+  <g fill="none" stroke="#c9a227" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1330 900 V260" />
+    <path d="M1330 260 L1560 260" />
+    <path d="M1330 260 L1250 330" />
+    <path d="M1300 900 L1360 900 L1360 860 L1300 860 Z" />
+    <path d="M1330 380 L1470 380" opacity="0.5"/>
+    <path d="M1500 260 L1500 300 L1520 320" />
+  </g>
+
+  <!-- dimension marks / drafting accents -->
+  <g stroke="#c9a227" stroke-opacity="0.5" stroke-width="2">
+    <path d="M300 800 H820" />
+    <path d="M300 792 V808 M820 792 V808" />
+  </g>
+</svg>

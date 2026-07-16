@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice">
+  <rect width="600" height="420" fill="#14181c"/>
+  <g stroke="#ffffff" stroke-opacity="0.04"><path d="M0 100H600 M0 200H600 M0 300H600 M150 0V420 M300 0V420 M450 0V420"/></g>
+  <rect x="0" y="330" width="600" height="90" fill="#0e1114"/>
+  <g fill="none" stroke="#c9a227" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M90 330 V180 L230 100 L370 180 V330"/>
+    <path d="M370 330 V240 H520 V330"/>
+    <path d="M370 240 H520" opacity="0.6"/>
+    <rect x="395" y="270" width="105" height="60" opacity="0.85"/>
+    <path d="M447 270 V330" opacity="0.5"/>
+    <rect x="130" y="220" width="60" height="70" opacity="0.85"/>
+    <rect x="260" y="220" width="60" height="70" opacity="0.85"/>
+    <path d="M60 200 L230 95 L400 200"/>
+  </g>
+  <text x="30" y="395" font-family="'Inter',Arial,sans-serif" font-size="20" fill="#e9c766" letter-spacing="1">REAR KITCHEN EXTENSION</text>
+</svg>
