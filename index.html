@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Nightfall — Zombie Survival</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Crosshair -->
+  <div id="crosshair">
+    <span class="dot"></span>
+    <span class="line top"></span>
+    <span class="line bottom"></span>
+    <span class="line left"></span>
+    <span class="line right"></span>
+  </div>
+
+  <!-- Damage vignette -->
+  <div id="damage-vignette"></div>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div class="hud-top-left">
+      <div class="health-wrap">
+        <div class="label">HEALTH</div>
+        <div class="bar health-bar"><div id="health-fill" class="fill"></div></div>
+      </div>
+      <div class="stamina-wrap">
+        <div class="label">STAMINA</div>
+        <div class="bar stamina-bar"><div id="stamina-fill" class="fill"></div></div>
+      </div>
+    </div>
+
+    <div class="hud-top-right">
+      <div id="wave-label">WAVE 1</div>
+      <div id="score-label">SCORE 0</div>
+      <div id="zombies-left-label">ZOMBIES: 0</div>
+    </div>
+
+    <div class="hud-bottom-right">
+      <div id="ammo-label">30 / 90</div>
+      <div id="weapon-label">ASSAULT RIFLE</div>
+    </div>
+
+    <div id="banner"></div>
+    <div id="pickup-toast"></div>
+  </div>
+
+  <!-- Start Screen -->
+  <div id="start-screen" class="overlay">
+    <div class="panel">
+      <h1>NIGHTFALL</h1>
+      <p class="subtitle">Zombie Apocalypse Survival</p>
+      <div class="instructions">
+        <div><b>WASD</b> — Move</div>
+        <div><b>MOUSE</b> — Look</div>
+        <div><b>LEFT CLICK</b> — Fire</div>
+        <div><b>R</b> — Reload</div>
+        <div><b>SHIFT</b> — Sprint</div>
+        <div><b>SPACE</b> — Jump</div>
+        <div><b>ESC</b> — Pause</div>
+      </div>
+      <button id="start-btn">CLICK TO SURVIVE</button>
+      <p class="hint">Survive endless waves of the undead. Collect ammo and medkits scattered around the compound.</p>
+    </div>
+  </div>
+
+  <!-- Pause Screen -->
+  <div id="pause-screen" class="overlay hidden">
+    <div class="panel">
+      <h1>PAUSED</h1>
+      <button id="resume-btn">RESUME</button>
+    </div>
+  </div>
+
+  <!-- Game Over Screen -->
+  <div id="gameover-screen" class="overlay hidden">
+    <div class="panel">
+      <h1 class="gameover-title">YOU DIED</h1>
+      <div class="stats">
+        <div>Wave Reached: <span id="final-wave">1</span></div>
+        <div>Zombies Killed: <span id="final-kills">0</span></div>
+        <div>Final Score: <span id="final-score">0</span></div>
+      </div>
+      <button id="restart-btn">TRY AGAIN</button>
+    </div>
+  </div>
+
+  <div id="loading-screen" class="overlay">
+    <div class="panel">
+      <h1>LOADING...</h1>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./js/vendor/three/build/three.module.js",
+      "three/addons/": "./js/vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
